@@ -1,0 +1,4 @@
+interface:
+  display_name: "S级漫剧角色概念设计"
+  short_description: "输入小说片段，提取人物道具并输出4套AI绘画提示词（3D全身/真人全身/GPT-A半身/GPT-B全景）"
+  default_prompt: "使用 $s-level-comic-character 根据我提供的小说片段，提取所有人物角色和高频道具，并为每个角色生成3D渲染、真人实拍、GPT-A半身特写、GPT-B全景站立四种风格的AI绘画提示词。"
